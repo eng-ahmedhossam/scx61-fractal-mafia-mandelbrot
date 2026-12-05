@@ -24,7 +24,7 @@ def mandelbrot_row(row, p):
     index = np.arange(width)          # which pixels are still running
     zr = np.zeros(width)
     zi = np.zeros(width)
-
+# After each iteration we drop escaped pixels (x^2 + y^2 > 4) so later iterations do less work; zi must be computed before zr is overwritten.
     for i in range(1, max_iter + 1):
         zr2 = zr * zr
         zi2 = zi * zi
