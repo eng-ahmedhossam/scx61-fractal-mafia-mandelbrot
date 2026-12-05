@@ -20,6 +20,7 @@ def main():
     rank = comm.Get_rank()
     size = comm.Get_size()
 
+   # Assign rows cyclically with step `size` starting at `rank` to balance uneven row workloads.
     my_rows = range(rank, p["height"], size)     # the only line that differs from block
 
     comm.Barrier()
