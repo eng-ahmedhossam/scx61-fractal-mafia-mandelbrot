@@ -6,7 +6,7 @@ Edit the `[FILL]` handles and agreed percentages before the `v1.0` freeze.
 | Role | Member | GitHub | Parts owned | Share (agreed by the team) |
 |---|---|---|---|---|
 | Member 1 (Serial + Correctness) | Ahmed Mohamed Ahmed Mahgoub | @ahmedasaker05 | `src/serial/mandelbrot_serial.py`, `src/common/row_function.py`, `tests/test_correctness.py`, `tests/compare_images.py` | [25% |
-| Member 2 (Block + Cyclic) | Toqa Essam Morteda | [FILL: handle] | `src/distributed/mandelbrot_block.py`, `src/distributed/mandelbrot_cyclic.py`, busy-time & imbalance printout | [FILL]% |
+| Member 2 (Block + Cyclic) | Toqa Essam Morteda | @Toka-bella | `src/distributed/mandelbrot_block.py`, `src/distributed/mandelbrot_cyclic.py`, busy-time & imbalance printout | 25% |
 | Member 3 (Dynamic + Benchmarks) | Mohamed El-Sayed Mohamed | @shanab5555 | `src/distributed/mandelbrot_dynamic.py`, `benchmarks/`, `docs/speedup.png`, `docs/splits.png`, `docs/batch_size.png` | 25% |
 | Member 4 (Integrator & Leader) | Ahmed Hossam Ibrahim Mohamed | @eng-ahmedhossam | `README.md`, `docker-compose.yml`, `docker/`, `requirements.txt`, `CONTRIBUTIONS.md`, `docs/FAILURE_LOG.md`, `docs/slides.pdf`, `run.sh`, demo video, fresh-clone test | [FILL]% |
 
